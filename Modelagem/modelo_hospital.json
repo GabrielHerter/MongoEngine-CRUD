@@ -1,0 +1,105 @@
+{
+    "nome": "Hospital de Clinicas",
+    "cidade": "Passo Fundo",
+    "medicos": [
+        {
+            "nome": "Juarez Antunes",
+            "especialidade": "Oncologista"
+        },
+        {
+            "nome": "Marcos Braz",
+            "especialidade": "Nefrologista"
+        },
+        {
+            "nome": "Antonella Fagundes",
+            "especialidade": "Cirurgia Vascular"
+        },
+        {
+            "nome": "Felipe Souza",
+            "especialidade": "Endoscopista Digestivo"
+        }
+    ],
+    "enfermarias": [
+        {
+            "setor": "Oncologia",
+            "pacientes": [
+                {
+                    "nome": "Gabriel Herter",
+                    "dataNascimento": "2006-03-17",
+                    "diagnostico": "Dores persistentes",
+                    "medicos": [
+                        {
+                            "nome": "Juarez Antunes",
+                            "especialidade": "Oncologista"
+                        }
+                    ]
+                },
+                {
+                    "nome": "José da Silva",
+                    "dataNascimento": "1983-05-15",
+                    "diagnostico": "Fadiga crônica",
+                    "medicos": [
+                        {
+                            "nome": "Juarez Antunes",
+                            "especialidade": "Oncologista"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "setor": "Hemodiálise",
+            "pacientes": [
+                {
+                    "nome": "Marcia Ferraz",
+                    "dataNascimento": "1993-02-23",
+                    "diagnostico": "Náuseas",
+                    "medicos": [
+                        {
+                            "nome": "Marcos Braz",
+                            "especialidade": "Nefrologista"
+                        }
+                    ]
+                },
+                {
+                    "nome": "Marcos Carlos de Almeida",
+                    "dataNascimento": "1964-02-09",
+                    "diagnostico": "Queda de pressão e cãibra",
+                    "medicos": [
+                        {
+                            "nome": "Antonella Fagundes",
+                            "especialidade": "Cirurgia Vascular"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "setor": "Endoscopia",
+            "pacientes": [
+                {
+                    "nome": "João dos Santos",
+                    "dataNascimento": "1976-02-16",
+                    "diagnostico": "Dor abdominal persistente",
+                    "medicos": [
+                        {
+                            "nome": "Felipe Souza",
+                            "especialidade": "Endoscopista Digestivo"
+                        }
+                    ]
+                },
+                {
+                    "nome": "Kelly de Andrade",
+                    "dataNascimento": "2001-02-26",
+                    "diagnostico": "Indigestão e vômitos frequentes",
+                    "medicos": [
+                        {
+                            "nome": "Felipe Souza",
+                            "especialidade": "Endoscopista Digestivo"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
